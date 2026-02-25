@@ -1,0 +1,113 @@
+/**index.wxss**/
+
+page {
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+.container {
+  font-family: PingFang SC, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  padding: 40rpx 30rpx;
+  box-sizing: border-box;
+}
+
+.recharge-header {
+  margin-bottom: 60rpx;
+}
+
+.recharge-title {
+  font-size: 48rpx;
+  font-weight: 600;
+  color: #333333;
+  text-align: center;
+}
+
+.amount-section {
+  margin-bottom: 50rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #333333;
+  margin-bottom: 30rpx;
+}
+
+.amount-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20rpx;
+  justify-content: space-between;
+}
+
+.amount-btn {
+  flex: 0 0 calc(50% - 10rpx);
+  height: 100rpx;
+  background-color: #ffffff;
+  border: 2rpx solid #e0e0e0;
+  border-radius: 16rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32rpx;
+  font-weight: 500;
+  color: #333333;
+  transition: all 0.3s ease;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+}
+
+.amount-btn.active {
+  background-color: #1890ff;
+  border-color: #1890ff;
+  color: #ffffff;
+  box-shadow: 0 4rpx 12rpx rgba(24, 144, 255, 0.3);
+}
+
+.phone-section {
+  margin-bottom: 60rpx;
+}
+
+.phone-input {
+  width: 100%;
+  height: 100rpx;
+  background-color: #ffffff;
+  border: 2rpx solid #e0e0e0;
+  border-radius: 16rpx;
+  padding: 0 30rpx;
+  font-size: 32rpx;
+  color: #333333;
+  box-sizing: border-box;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.04);
+}
+
+.phone-input::placeholder {
+  color: #999999;
+}
+
+.submit-section {
+  margin-top: 80rpx;
+}
+
+.submit-btn {
+  width: 100%;
+  height: 100rpx;
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  border-radius: 16rpx;
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 8rpx 20rpx rgba(24, 144, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.submit-btn::after {
+  border: none;
+}
+
+.submit-btn:active {
+  opacity: 0.9;
+  transform: scale(0.98);
+}

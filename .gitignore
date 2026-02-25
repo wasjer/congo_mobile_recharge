@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# WeChat miniprogram
+project.private.config.json
+
+# Logs and temp
+*.log
+.DS_Store
+Thumbs.db

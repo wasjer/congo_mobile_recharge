@@ -1,0 +1,55 @@
+<!--index.wxml-->
+<view class="container">
+  <view class="recharge-header">
+    <view class="recharge-title">手机充值</view>
+  </view>
+  
+  <view class="amount-section">
+    <view class="section-title">选择充值金额</view>
+    <view class="amount-buttons">
+      <view 
+        class="amount-btn {{selectedAmount === 10 ? 'active' : ''}}"
+        bindtap="selectAmount"
+        data-amount="10"
+      >
+        10 USD
+      </view>
+      <view 
+        class="amount-btn {{selectedAmount === 20 ? 'active' : ''}}"
+        bindtap="selectAmount"
+        data-amount="20"
+      >
+        20 USD
+      </view>
+      <view 
+        class="amount-btn {{selectedAmount === 50 ? 'active' : ''}}"
+        bindtap="selectAmount"
+        data-amount="50"
+      >
+        50 USD
+      </view>
+      <view 
+        class="amount-btn {{selectedAmount === 100 ? 'active' : ''}}"
+        bindtap="selectAmount"
+        data-amount="100"
+      >
+        100 USD
+      </view>
+    </view>
+  </view>
+
+  <view class="phone-section">
+    <view class="section-title">手机号码</view>
+    <input 
+      class="phone-input"
+      type="number"
+      placeholder="请输入刚果金手机号"
+      value="{{phoneNumber}}"
+      bindinput="onPhoneInput"
+    />
+  </view>
+
+  <view class="submit-section">
+    <button class="submit-btn" bindtap="confirmRecharge">确认充值</button>
+  </view>
+</view>
